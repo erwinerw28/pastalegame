@@ -370,3 +370,14 @@ openx.com, 561436793, RESELLER, 6a698e2ec38604c6
 xandr.com, 16856, RESELLER
 bigo.sg, 7id17wm5ly, RESELLER
 openx.com, 561470659, RESELLER, 6a698e2ec38604c6
+adwmg.com, 159512, RESELLER, c9688a22012618e7
+appnexus.com, 17973, RESELLER, f5ab79cb980f11d1
+bold-win.com, 1013, RESELLER, 71746737d0bab951
+monetrix.ai, 10761, RESELLER
+my-cast.tv, 987033, RESELLER, 8c33fe1bd714ffd7
+playdigo.com, 1965, RESELLER
+pubmatic.com, 165874, RESELLER, 5d62403b186f2ace
+smaato.com, 1100059345, RESELLER, 07bcf65f187117b4
+start.io, 131192070, RESELLER
+triplelift.com, 8614, RESELLER, 6c33edb13117fd86
+undertone.com, 4325, RESELLER
